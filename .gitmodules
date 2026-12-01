@@ -13,7 +13,7 @@
 	url = https://github.com/cran/R2sample
 [submodule "RChiSquare"]
 	path = RChiSquare
-	url = https://github.com/cran/RChiSquare
+	url = https://github.com/wolfgangrolke/rchisquare
 [submodule "Rgof"]
 	path = Rgof
 	url = https://github.com/cran/Rgof
